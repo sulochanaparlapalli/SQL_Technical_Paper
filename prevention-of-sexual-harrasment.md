@@ -13,6 +13,8 @@ Sexual harassment includes any unwelcome behaviour of a sexual nature that creat
 
 Any behaviour that makes a person feel unsafe, embarrassed, threatened, or uncomfortable can be considered harassment.
 
+---
+
 ## 2. What would you do in case you face or witness any incident or repeated incidents of such behaviour?
 
 If I face or witness such behaviour, I would:

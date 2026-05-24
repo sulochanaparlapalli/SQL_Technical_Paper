@@ -9,6 +9,8 @@ The points that were new to me were:
 * Joining meetings a few minutes early to build better relationships with teammates.
 * The idea of preserving attention by avoiding distractions, blocking social media during work hours, and practicing deep work for better productivity.
 
+--- 
+
 ## Question 2: Which area do you think you need to improve on? What are your ideas to make progress in that area?
 
 I think I need to improve on communication and asking better technical questions. Sometimes I spend too much time trying to solve issues alone instead of explaining the problem clearly and seeking help early.
