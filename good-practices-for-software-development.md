@@ -1,6 +1,6 @@
 # Good Practices for Software Development
 
-## Which point(s) were new to you?
+## 1. Which point(s) were new to you?
 
 The points that were new to me were:
 
@@ -11,7 +11,7 @@ The points that were new to me were:
 
 --- 
 
-## Question 2: Which area do you think you need to improve on? What are your ideas to make progress in that area?
+## 2. Which area do you think you need to improve on? What are your ideas to make progress in that area?
 
 I think I need to improve on communication and asking better technical questions. Sometimes I spend too much time trying to solve issues alone instead of explaining the problem clearly and seeking help early.
 

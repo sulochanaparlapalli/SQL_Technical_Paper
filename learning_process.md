@@ -2,9 +2,13 @@
 
 The Feynman Technique is a learning method where you understand a topic deeply by explaining it in very simple words as if teaching a beginner.
 
+---
+
 ## 2. What was the most interesting story or idea for you?
 
 The most interesting idea is that learning is not just about studying harder, but about using two modes of thinking—focused and diffused thinking together, and how switching between them helps solve difficult problems and generate creative ideas (like insights coming during relaxation or breaks).
+
+---
 
 ## 3. What are active and diffused modes of thinking?
 
@@ -13,12 +17,16 @@ A concentrated way of thinking where you focus deeply on one problem and solve i
 * Diffused mode:
 A relaxed thinking state where the brain works in the background, helping you make connections and get creative ideas (happens during walking, resting, or sleeping).
 
+---
+
 ## 4. What are the steps to take when approaching a new topic? Only mention the points.
 
 * Deconstruct the skill
 * Learn enough to self-correct
 * Remove barriers to practice
 * Practice for at least 20 hours
+
+---
 
 ## 5. What are some of the actions you can take going forward to improve your learning process?
 

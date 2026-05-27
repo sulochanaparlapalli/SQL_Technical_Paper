@@ -1,6 +1,6 @@
-## Prevention of Sexual Harassment
+# Prevention of Sexual Harassment
 
-# 1. What kinds of behaviour cause sexual harassment?
+## 1. What kinds of behaviour cause sexual harassment?
 
 Sexual harassment includes any unwelcome behaviour of a sexual nature that creates an uncomfortable, hostile, humiliating, or unsafe environment. Such behaviour can be verbal, non-verbal, physical, or online. Examples include:
 
